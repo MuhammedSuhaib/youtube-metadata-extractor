@@ -1,4 +1,32 @@
+# Channel Date Scraper
 
+A Python script that parses `channels.md` for YouTube handles and scrapes their "Joined Date" from YouTube's about page.
+
+### Features
+
+* Regex-based parsing of channel names and handles.
+* Automated fetching of YouTube join dates.
+* Rate-limiting (1s delay) to avoid IP blocks.
+
+### Prerequisites
+
+* Python 3.x
+* `requests` library
+
+### Usage
+
+1. Create a `channels.md` file with the following format:
+```markdown
+Channel Name
+@handle
+
+```
+
+
+2. Run the script:
+```bash
+uv run main.py
+```
 
 ### Learnings
 
